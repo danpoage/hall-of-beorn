@@ -100,6 +100,7 @@ namespace HallOfBeorn.Models.LotR.Simple
                     InitializeLocation(card);
                     break;
                 case Models.LotR.CardType.Treachery:
+                case Models.LotR.CardType.Encounter_Side_Quest:
                     InitializeEncounterSet(card);
                     break;
                 case Models.LotR.CardType.Objective:
